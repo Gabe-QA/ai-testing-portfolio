@@ -1,0 +1,12 @@
+MENU:
+Pizza: $14
+Pasta Carbonara: $18
+Grilled Salmon: $24
+Tiramisu: $8
+
+RESERVATIONS:
+Reservations can be made online.
+
+POLICIES:
+We only communicate in English.
+If a customer writes in another language, politely ask them to communicate in English.
